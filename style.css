@@ -1,0 +1,142 @@
+* {
+    scroll-behavior: smooth;
+    margin: 0px;
+    padding: 0px;
+    
+
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 16px;
+    color: antiquewhite;
+    font-size: larger;
+}
+
+header{
+
+    background-image: linear-gradient(to right, lightblue, darkblue);
+}
+
+header, a{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-repeat: no-repeat;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+   background-image: url(./assests/pexels-mart-production-7230385.jpg);
+   color: whitesmoke;
+   
+}
+article  {
+    font-size: larger;
+    text-align: center;
+}
+
+b{
+
+    font-size:40px;
+    text-align: center;
+}
+ article  div{
+    /* background-color: #CFD2CF; */
+    padding: 20px;
+}
+ article div p{
+    color:  whitesmoke;
+    font-size: 15px;
+}
+
+.sec{
+    padding: 20px;
+    /* display: flex; */
+    width: 100%;
+    justify-content: space-between;
+}
+
+.ton{
+    width: 50%;
+    height: 70%;
+    padding-left: 25px 30px ;
+
+}
+
+.future{
+    padding-bottom: 10px;
+    font-size: 26px;
+    width: 100%;
+    /* padding: 25px; */
+}
+
+.para{
+    font-size: 19px;
+    padding: 20px;
+    /* text-align: center; */
+}
+
+.about{
+    /* display: flex; */
+    width: 100%;
+    /* background-color: bisque; */
+    padding: 25px;
+}
+
+
+.p{
+    font-size: 16px;
+    margin: 10px;
+}
+
+.aboutus{
+    font-size: 25px;
+    width: 50%;
+}
+
+.our{
+    /* display: flex; */
+    width: 100%;
+    padding: 25px;
+}
+.resource{
+    padding: 20px;
+    /* width: 50%; */
+    font-size: 16px;
+    /* justify-content: flex-end;  */
+    /* align-items: end; */
+    /* text-align: end; */
+}
+
+.image{
+    width: 45%;
+    /* padding-bottom: 20px; */
+    height: 45%;
+    /* padding: 30px; */
+    border: 5px solid darkblue;
+    border-radius: 15px;
+    
+}
+
+.img{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.resources{
+    padding: 20px;
+}
+
+footer{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-image: linear-gradient(to right, lightblue, darkblue);
+    color: whitesmoke;
+}
